@@ -8,6 +8,11 @@ authors:
     affiliation: "Instituto de Energia e Ambiente, Universidade de São Paulo (IEE-USP)"
     email: jteruya@usp.br
 version: 1.0.0
+doi: 10.5281/zenodo.25728497
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25728497
+    description: "Zenodo archive of version 1.0.0"
 date-released: 2026-12-28
 license: MIT
 repository-code: "https://github.com/joshu007/sg-well-seismic"

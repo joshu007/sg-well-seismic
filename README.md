@@ -1,5 +1,7 @@
 # sg-well-seismic
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25728497.svg)](https://doi.org/10.5281/zenodo.25728497)
+
 Reproducible code for the article **"Savitzky–Golay filtering in well-to-seismic analysis: Synthetic benchmarks and truth-free validation with repeat logs and open seismic data at Poseidon, Browse Basin"** (J. A. Teruya, submitted to *Geophysics*).
 
 The repository contains:
@@ -110,7 +112,9 @@ All random draws use fixed seeds, so the JSON results are reproduced exactly.
 
 ## Citation
 
-See `CITATION.cff`. Until the article is published, please cite this repository.
+See `CITATION.cff`. Until the article is published, please cite the archived code:
+
+> Teruya, J. A., 2026, sg-well-seismic: Code for Savitzky–Golay filtering in well-to-seismic analysis, version 1.0.0: Zenodo, doi: [10.5281/zenodo.25728497](https://doi.org/10.5281/zenodo.25728497).
 
 ## License
 
