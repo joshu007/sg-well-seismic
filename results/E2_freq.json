@@ -1,0 +1,46 @@
+{
+ "schafer_check": {
+  "2": {
+   "mean_ratio": 0.5469653280315587,
+   "max_dev_pct": 11.224947915848627
+  },
+  "4": {
+   "mean_ratio": 0.5222913711699246,
+   "max_dev_pct": 6.183279550359733
+  },
+  "6": {
+   "mean_ratio": 0.5123655051236622,
+   "max_dev_pct": 4.1313277166041384
+  }
+ },
+ "equal_cutoff": {
+  "SG N=2, 2M+1=31": {
+   "length": 31,
+   "fc_3dB": 0.0344375,
+   "passband_dev_dB_at_half_fc": -0.22007911698693486,
+   "max_stopband_gain_dB": -16.166366133393378,
+   "noise_gain_white": 0.07270704823541312
+  },
+  "Media m\u00f3vil, 13 muestras": {
+   "length": 13,
+   "fc_3dB": 0.034125,
+   "passband_dev_dB_at_half_fc": -0.7105494902775044,
+   "max_stopband_gain_dB": -13.0874643498193,
+   "noise_gain_white": 0.07692307692307694
+  },
+  "Gaussiano, \u03c3=3.85 muestras": {
+   "length": 41,
+   "fc_3dB": 0.0344375,
+   "passband_dev_dB_at_half_fc": -0.7498986970061089,
+   "max_stopband_gain_dB": -27.09466527813506,
+   "noise_gain_white": 0.07331252638634642
+  },
+  "SG ponderado (Hann), 2M+1=41": {
+   "length": 41,
+   "fc_3dB": 0.0345625,
+   "passband_dev_dB_at_half_fc": -0.23582035557433384,
+   "max_stopband_gain_dB": -35.5925925697766,
+   "noise_gain_white": 0.06908142192744855
+  }
+ }
+}

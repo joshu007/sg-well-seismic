@@ -1,0 +1,93 @@
+{
+ "input_snr_db": -0.002667763494336184,
+ "mean | constant time": {
+  "width": 3.0,
+  "snr_db": 7.501945124362668
+ },
+ "mean | true dip": {
+  "width": 8.0,
+  "snr_db": 9.612663645638223
+ },
+ "mean | estimated dip": {
+  "width": 6.0,
+  "snr_db": 9.62250877015496
+ },
+ "Gaussian | constant time": {
+  "width": 2.0,
+  "snr_db": 7.663989880096635
+ },
+ "Gaussian | true dip": {
+  "width": 5.0,
+  "snr_db": 10.21247686407105
+ },
+ "Gaussian | estimated dip": {
+  "width": 4.0,
+  "snr_db": 9.961428303348539
+ },
+ "SG N=2 | constant time": {
+  "width": 7.0,
+  "snr_db": 7.413401958051273
+ },
+ "SG N=2 | true dip": {
+  "width": 17.0,
+  "snr_db": 9.284318691939799
+ },
+ "SG N=2 | estimated dip": {
+  "width": 14.0,
+  "snr_db": 9.40887947435494
+ },
+ "SG N=4 | constant time": {
+  "width": 11.0,
+  "snr_db": 7.332932758824447
+ },
+ "SG N=4 | true dip": {
+  "width": 25.0,
+  "snr_db": 9.150673247603292
+ },
+ "SG N=4 | estimated dip": {
+  "width": 21.0,
+  "snr_db": 9.322251447032155
+ },
+ "paired": {
+  "SG N=2 | true dip minus Gaussian | true dip": [
+   -0.9281581721312511,
+   -0.9890843586447846,
+   -0.8620765019851032
+  ],
+  "SG N=2 | true dip minus mean | true dip": [
+   -0.32834495369842465,
+   -0.35392624920582777,
+   -0.3042354596139642
+  ],
+  "SG N=4 | true dip minus Gaussian | true dip": [
+   -1.0618036164677558,
+   -1.1166182624410528,
+   -1.0025890969057356
+  ],
+  "SG N=2 | estimated dip minus Gaussian | estimated dip": [
+   -0.5525488289936,
+   -0.6429670860772839,
+   -0.46342194533810366
+  ],
+  "SG N=4 | estimated dip minus Gaussian | estimated dip": [
+   -0.6391768563163859,
+   -0.7257932337419156,
+   -0.5547942306112758
+  ],
+  "Gaussian | estimated dip minus Gaussian | constant time": [
+   2.297438423251905,
+   2.1038725479918274,
+   2.4859007257757755
+  ],
+  "SG N=2 | estimated dip minus SG N=2 | constant time": [
+   1.9954775163036655,
+   1.7287453718209476,
+   2.2563068876044055
+  ],
+  "SG N=2 | constant time minus Gaussian | constant time": [
+   -0.25058792204536073,
+   -0.2903467970330614,
+   -0.21178829971622218
+  ]
+ }
+}

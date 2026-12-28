@@ -1,0 +1,14 @@
+# data are not redistributed (download from TGS/AWS and NOPIMS)
+data/
+*.las
+*.LAS
+*.sgy
+*.segy
+# generated figures
+figs/*.png
+poseidon/figs/*.png
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/

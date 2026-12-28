@@ -1,0 +1,191 @@
+{
+ "per_well": {
+  "Poseidon-1": {
+   "mean | constant time": 32.61043576108186,
+   "mean | dip-steered": 33.320730658668,
+   "SG N=2 | constant time": 34.21662228053325,
+   "SG N=2 | dip-steered": 34.31080650716457,
+   "SG N=4 | constant time": 33.95781135524791,
+   "SG N=4 | dip-steered": 34.00088979041816,
+   "Gaussian | constant time": 32.59244681715524,
+   "Gaussian | dip-steered": 33.310131564865245
+  },
+  "Poseidon-2": {
+   "mean | constant time": 31.912128739462307,
+   "mean | dip-steered": 32.647918404775595,
+   "SG N=2 | constant time": 33.68757436215988,
+   "SG N=2 | dip-steered": 33.805644736804226,
+   "SG N=4 | constant time": 33.534173598868755,
+   "SG N=4 | dip-steered": 33.668038025789414,
+   "Gaussian | constant time": 31.891394543463324,
+   "Gaussian | dip-steered": 32.634225235153515
+  },
+  "Kronos-1": {
+   "mean | constant time": 31.3330681020558,
+   "mean | dip-steered": 33.12755374915203,
+   "SG N=2 | constant time": 33.81894383203244,
+   "SG N=2 | dip-steered": 34.0525904999408,
+   "SG N=4 | constant time": 33.7691127750207,
+   "SG N=4 | dip-steered": 33.89295535690052,
+   "Gaussian | constant time": 31.305375559132855,
+   "Gaussian | dip-steered": 33.11612384694979
+  },
+  "Boreas-1": {
+   "mean | constant time": 28.907235535129935,
+   "mean | dip-steered": 32.23903246052024,
+   "SG N=2 | constant time": 32.66539229428784,
+   "SG N=2 | dip-steered": 33.575247751813954,
+   "SG N=4 | constant time": 32.08636316355884,
+   "SG N=4 | dip-steered": 33.24956881814092,
+   "Gaussian | constant time": 28.868723404201702,
+   "Gaussian | dip-steered": 32.22292014900887
+  }
+ },
+ "pooled": {
+  "mean | constant time": 30.950319838471223,
+  "mean | dip-steered": 32.813181289349686,
+  "SG N=2 | constant time": 33.55826867844692,
+  "SG N=2 | dip-steered": 33.927417888291934,
+  "SG N=4 | constant time": 33.270817356091754,
+  "SG N=4 | dip-steered": 33.693189474014844,
+  "Gaussian | constant time": 30.921338660322096,
+  "Gaussian | dip-steered": 32.80001181973321
+ },
+ "paired": {
+  "SG N=2 | dip-steered minus Gaussian | dip-steered": [
+   1.1274060685587273,
+   1.0206875110620834,
+   1.2414320220319952
+  ],
+  "SG N=2 | dip-steered minus mean | dip-steered": [
+   1.1142365989422487,
+   1.0090437700225043,
+   1.2263249522596473
+  ],
+  "SG N=4 | dip-steered minus Gaussian | dip-steered": [
+   0.8931776542816365,
+   0.8082828664297379,
+   0.9775256962065666
+  ],
+  "Gaussian | dip-steered minus Gaussian | constant time": [
+   1.878673159411111,
+   1.3481246137578344,
+   2.38490768261621
+  ],
+  "SG N=2 | dip-steered minus SG N=2 | constant time": [
+   0.36914920984501265,
+   0.22693932101518488,
+   0.5271442230424627
+  ],
+  "mean | dip-steered minus mean | constant time": [
+   1.8628614508784622,
+   1.335863027296823,
+   2.3657197364108007
+  ]
+ },
+ "by_width": {
+  "mean | constant time": {
+   "1": 30.950319838471223,
+   "2": 25.573454015701596,
+   "3": 21.134834302154353,
+   "4": 17.85022964337303,
+   "6": 13.495932018472047
+  },
+  "mean | dip-steered": {
+   "1": 32.813181289349686,
+   "2": 29.239529050130276,
+   "3": 25.367978991657118,
+   "4": 22.234650044827852,
+   "6": 17.82565695312123
+  },
+  "SG N=2 | constant time": {
+   "2": 33.240989882490474,
+   "3": 33.55826867844692,
+   "4": 31.90823537237149,
+   "6": 25.64353974524435
+  },
+  "SG N=2 | dip-steered": {
+   "2": 33.32483136888869,
+   "3": 33.927417888291934,
+   "4": 33.294447457839865,
+   "6": 29.55560451549914
+  },
+  "SG N=4 | constant time": {
+   "3": 32.58315983940368,
+   "4": 33.64323688626577,
+   "6": 33.27990774323813
+  },
+  "SG N=4 | dip-steered": {
+   "3": 32.65790328645188,
+   "4": 33.72358126964081,
+   "6": 33.75799600750519
+  },
+  "Gaussian | constant time": {
+   "0.5": 30.921338660322096,
+   "0.75": 30.15911822355853,
+   "1.0": 28.43204851556426,
+   "1.5": 24.487884935859046,
+   "2.0": 21.24688252643096,
+   "3.0": 17.41207552103654
+  },
+  "Gaussian | dip-steered": {
+   "0.5": 32.80001181973321,
+   "0.75": 32.42422305964788,
+   "1.0": 31.38867105309389,
+   "1.5": 28.360939905637114,
+   "2.0": 25.451210865836064,
+   "3.0": 21.747002889794697
+  }
+ },
+ "chosen_width": {
+  "mean | constant time": {
+   "Poseidon-1": 1,
+   "Poseidon-2": 1,
+   "Kronos-1": 1,
+   "Boreas-1": 1
+  },
+  "mean | dip-steered": {
+   "Poseidon-1": 1,
+   "Poseidon-2": 1,
+   "Kronos-1": 1,
+   "Boreas-1": 1
+  },
+  "SG N=2 | constant time": {
+   "Poseidon-1": 3,
+   "Poseidon-2": 3,
+   "Kronos-1": 3,
+   "Boreas-1": 3
+  },
+  "SG N=2 | dip-steered": {
+   "Poseidon-1": 3,
+   "Poseidon-2": 3,
+   "Kronos-1": 3,
+   "Boreas-1": 3
+  },
+  "SG N=4 | constant time": {
+   "Poseidon-1": 4,
+   "Poseidon-2": 4,
+   "Kronos-1": 4,
+   "Boreas-1": 6
+  },
+  "SG N=4 | dip-steered": {
+   "Poseidon-1": 4,
+   "Poseidon-2": 6,
+   "Kronos-1": 6,
+   "Boreas-1": 6
+  },
+  "Gaussian | constant time": {
+   "Poseidon-1": 0.5,
+   "Poseidon-2": 0.5,
+   "Kronos-1": 0.5,
+   "Boreas-1": 0.5
+  },
+  "Gaussian | dip-steered": {
+   "Poseidon-1": 0.5,
+   "Poseidon-2": 0.5,
+   "Kronos-1": 0.5,
+   "Boreas-1": 0.5
+  }
+ },
+ "seconds": 9.275073289871216
+}

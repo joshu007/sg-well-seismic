@@ -1,0 +1,23 @@
+{
+ "scipy": "1.18.1",
+ "numpy": "2.5.3",
+ "n_coeff_cases": 1446,
+ "max_rel_err_ours_vs_exact": 9.261927190152626e-14,
+ "max_rel_err_scipy_vs_exact": 0.001236976904321463,
+ "scipy_cases_err_gt_1e8": 172,
+ "scipy_bad_min_window": 25,
+ "scipy_bad_orders": [
+  6,
+  7,
+  8
+ ],
+ "n_filter_cases": 1140,
+ "max_rel_err_filter_vs_scipy_order_le6": 1.7335311953613788e-06,
+ "trace_abs_err": 1.7763568394002505e-15,
+ "order_equivalences_max_abs_diff": {
+  "smooth_N2_vs_N3": 1.6653345369377348e-16,
+  "smooth_N4_vs_N5": 4.440892098500626e-16,
+  "deriv1_N1_vs_N2": 1.3877787807814457e-17,
+  "deriv1_N3_vs_N4": 1.6653345369377348e-16
+ }
+}

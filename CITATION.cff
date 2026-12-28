@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+title: "sg-well-seismic: Savitzky-Golay filtering in well-to-seismic analysis (code)"
+authors:
+  - family-names: Teruya Monroe
+    given-names: Jorge Antonio
+    orcid: "https://orcid.org/0000-0003-3537-040X"
+    affiliation: "Instituto de Energia e Ambiente, Universidade de São Paulo (IEE-USP)"
+    email: jteruya@usp.br
+version: 1.0.0
+date-released: 2026-12-28
+license: MIT
+repository-code: "https://github.com/joshu007/sg-well-seismic"
+keywords: [Savitzky-Golay, well logs, well tie, seismic filtering, repeat logs, Poseidon]
